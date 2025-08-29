@@ -6,7 +6,7 @@
 import streamlit as st
 
 # 页面配置
-st.set_page_config(page_title="水稻作物系数计算器", layout="wide")
+st.set_page_config(page_title="水稻作物系数计算器v1", layout="wide")
 
 # ================= 辅助函数 =================
 def float_input(label, default=0.0, fmt="%.2f"):
